@@ -1,0 +1,9 @@
+.idea
+.idea/airflow_dags.iml
+.idea/inspectionProfiles/Project_Default.xml
+.idea/inspectionProfiles/profiles_settings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
+.idea/workspace.xml
+ dags/__pycache__/
